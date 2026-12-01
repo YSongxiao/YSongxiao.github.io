@@ -48,7 +48,7 @@ My research interest includes medical imaging, computer vision, LLM Agent and VL
 
 <div class="dataset-feature">
   <div class="dataset-feature__hero">
-    <div class="dataset-feature__tag">New · Full-hand RA benchmark</div>
+    <div class="dataset-feature__tag">NeurIPS 2026 · Full-hand RA benchmark</div>
     <h3>RAM-H1200</h3>
     <p>
       A unified hand radiograph dataset for rheumatoid arthritis analysis, covering whole-hand bone instance segmentation,
