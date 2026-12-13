@@ -28,6 +28,7 @@ My research interest includes medical imaging, computer vision, LLM Agent and VL
 
 <div class='news-scroll' markdown='1' tabindex='0' role='region' aria-label='News'>
 
+- *2026.12*: &nbsp;🎉🎉 One paper is accepted by **AAAI 2027**.
 - *2026.10*: &nbsp;🎉🎉 I received Financial Assistance Award from **NeurIPS 2026**.
 - *2026.10*: &nbsp;🎉🎉 I was recognized as a **Top Reviewer at NeurIPS 2026**.
 - *2026.09*: &nbsp;🎉🎉 I received my **Doctor of Engineering** degree from **Institute of Science Tokyo (formerly Tokyo Institute of Technology)**.
